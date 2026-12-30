@@ -1,0 +1,8 @@
+# Private or local files
+.env*
+*.local.*
+Agent Brain.md
+.claude/
+node_modules/
+.DS_Store
+Thumbs.db
