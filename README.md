@@ -49,3 +49,7 @@ Then:
 - Separate chats need the Claude Code desktop app. Elsewhere, Shin uses sub-agents instead.
 - More agents use more tokens. Shin starts none when one agent can do the job.
 - Agents agreeing with each other is not proof. Check anything that matters.
+
+## License
+
+ShinSkills is open source under the [MIT License](LICENSE). You can use, change and share it, as long as you keep the copyright and license notice.
