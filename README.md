@@ -19,30 +19,14 @@ Shin never sends, posts, spends, installs or deletes without your yes.
 |---|---|
 | `skills/shin/SKILL.md` | The full flow |
 | `agents/council-member.md` | One seat in a three-agent debate: growth, money or skeptic. It can only read |
-| `templates/personality.md` | Shin's personality, to paste into your `CLAUDE.md` |
+| `templates/personality.md` | Shin's personality, for use in `CLAUDE.md` |
 | `templates/agent-brain.md` | An empty shared memory file for your agents |
 
-## Install
+## Access
 
-From this folder, in PowerShell:
+ShinSkills is public to read, but it is not free to use. You need written permission before you copy, install, change or sell it. See [LICENSE](LICENSE).
 
-```powershell
-New-Item -ItemType Directory -Force "$HOME\.claude\skills", "$HOME\.claude\agents"
-```
-
-```powershell
-Copy-Item -Recurse skills\shin "$HOME\.claude\skills\"
-```
-
-```powershell
-Copy-Item agents\council-member.md "$HOME\.claude\agents\"
-```
-
-Then:
-
-1. Copy `templates/agent-brain.md` into your project as `Agent Brain.md` and fill it in.
-2. Paste `templates/personality.md` into `CLAUDE.md` if you want the personality.
-3. Start a new session and type `/shin` followed by your idea.
+To ask for access, [open an issue](https://github.com/DDragunar/ShinSkills/issues) and say how you plan to use it. Issues are public, so leave out private details.
 
 ## Good to know
 
